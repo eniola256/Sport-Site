@@ -1,0 +1,696 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  background-color: rgb(236, 237, 238);
+}
+
+
+
+.Granger{
+    background: url(/img/basketball-1587626_1280.jpg) rgba(255, 255, 255, 0.205);
+    background-size: cover;
+    height: 100vh;
+    position: relative;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+    padding: 8px 20px;
+    border-bottom: 0.2px solid white;
+
+}
+.nav-right{
+    
+}
+
+.nav-left{
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    align-items: center;
+}
+
+.logo{
+    font-size: 20px;
+    color: white;
+    font-weight: 400;
+}
+
+.nav-items{
+    display: flex;
+    gap: 20px;
+}
+
+.nav-items a{
+    color: white;
+    text-decoration: none;
+    font-weight: 300;
+}
+
+.intro{
+    color: white;
+    padding: 12px 15px;
+}
+
+.theme {
+  border: none;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.301); /* transparent white */
+  backdrop-filter: blur(10px); /* glass blur */
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+  padding-left: 3px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  box-shadow: 0 2px 6px rgba(255, 255, 255, 0.1);
+}
+
+/* make the sun circular with white border */
+.theme .fa-sun {
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  padding: 6px;
+  color: white;
+  
+}
+
+/* adjust both icons’ size */
+.theme .fa-solid {
+  font-size: 20px;
+}
+
+.main-info{
+    position: absolute;
+    top: 11rem;
+    left: 9rem;
+    color: white;
+    font-weight: 370;
+}
+
+.main-info .p1{
+    font-size: 30px;
+}
+.main-info .p2{
+    font-size: 13px;
+    font-weight: 300;
+}
+
+.fa-web-awesome{
+    color: gold;
+}
+
+.main-heading {
+  position: absolute;
+  bottom: 0px;
+  left: 0;
+  right: 0;           /* span full width */
+  display: flex;
+  justify-content: center; /* center the text */
+  height: auto;
+}
+
+.main-heading h1 {
+    position: absolute;
+  font-size: 19rem;
+  font-weight: 370;
+    /* fix: needs % not just 100 */
+     /* 80% of viewport width */
+  text-align: center;
+  letter-spacing: 15px;
+  padding-top: 16rem;
+  color: white;
+ bottom: 0;
+}
+
+.main-img{
+    position: absolute;
+    right: 20rem;
+    bottom: 8rem;
+}
+
+.main-img img{
+    width: 25rem;
+}
+.benefit-Date{
+    background-color: rgb(236, 237, 238);
+}
+.bd{
+    display: flex;
+    padding: 40px 20px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    height: 35rem;
+}
+.benefit{
+    flex-basis: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height: 100%;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.date{
+    flex-basis: 70%;
+}
+.b-head{
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.b-head .dot {
+  background-color: rgb(0, 195, 255);
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.b-head{
+    font-weight: 450;
+}
+.b-sub-head{
+    font-size: 45px;
+}
+.b-flexi{
+    display: flex;
+    gap: 20px;
+    padding-bottom: 20px;
+}
+
+.b-flexi p{
+    background-color: white;
+    border-radius: 15px;
+    font-weight: 470;
+    display: flex;
+    gap: 7px;
+    padding: 5px 7px;
+    align-items: center;
+}
+.b-sub{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.con{
+    background: white;
+    padding: 10px;
+    border-radius: 15px;
+    padding-bottom: 10px;
+}
+
+.con-head{
+    font-weight: 500;
+    padding-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.sp-p-head{
+    font-weight: 500;
+    padding-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+.date{
+    display: flex;
+    height: 100%;
+    width: 100%;
+    gap: 60px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.date-main-txt{
+    flex-basis: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.d-img{
+    flex-basis: 50%;
+    width: 100%;
+    height: 100%;
+    z-index: 999;
+    position: relative;
+}
+
+.d-img img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.dmt-head{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.dmt-heading{
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+.dmt-heading span{
+    color: orangered;
+}
+
+.dmt-sub-heading{
+    font-size: 50px;
+}
+
+.dmt-sub-btn{
+    display: flex;
+    align-items: center;
+    background: black;
+    color: white;
+    justify-content: space-between;
+    padding: 13px 13px;
+    border-radius: 29px;
+}
+
+.d-img-head{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: white;
+    font-weight: 500;
+    padding: 7px 10px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.d-img-analysis {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: rgba(255, 255, 255, 0.32);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;   /* 🔥 Key: ensures inner sections follow parent radius */
+    width: 180px;       /* optional, for stable layout */
+}
+
+/* --- TOP SECTION --- */
+.dia-top {
+    background: white;
+    padding: 12px;
+    border-bottom: 1px solid #e0e0e0; /* straight bottom line */
+}
+
+.dia-top .dia-p1 {
+    font-size: 14px;
+    color: rgb(150, 150, 150);
+    text-align: center;
+}
+
+.dia-p2 {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    align-items: center;
+}
+
+.dia-p2-num1 {
+    font-size: 28px;
+    font-weight: 500;
+}
+
+.dia-p2-num2 {
+    font-weight: 500;
+}
+
+/* --- BOTTOM SECTION --- */
+.dia-bottom {
+    display: flex;
+    width: 100%;
+    height: 50px;              /* adjust height if needed */
+}
+
+.dia-p3-1 {
+    flex: 7;                   /* 70% */
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    background: rgb(0, 162, 255);
+    color: white;
+    width: 100%;
+    justify-content: center;
+}
+
+.dia-p3-2 {
+    flex: 3;                   /* 30% */
+    background: rgba(230, 230, 230, 0.24);
+}
+.program{
+    padding: 20px;
+}
+.program-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    width: 100%;
+}
+
+.p-head{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    
+}
+.p-head-txt{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.p-head-txt p{
+    background-color: #e0e0e06c;
+    border-radius: 20px;
+    font-weight: 400;
+    display: flex;
+    gap: 10px;
+    padding: 5px 7px;
+    align-items: center;
+}
+.p-head-main{
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+.p-head-main .dot {
+  background-color: rgb(0, 195, 255);
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.p-sub-head{
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+.p-sub-head1{
+    font-size: 60px;
+    flex-basis: 60%;
+    width: 100%;
+}
+.p-sub-head2{
+    flex-basis: 40%;
+    width: 100%;
+}
+
+.program img{
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+    border-radius: 20px;
+}
+.p-main{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+    height: 25rem;
+    gap: 20px;
+}
+
+.p-main-txt{
+    flex-basis: 50%;
+     display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+.pmt-top-num{
+    font-size: 40px;
+}
+.pmt-top-num span{
+    font-size: 17px;
+    color: #b6b4b4;
+}
+.pmt-bottom{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.pmt-b-left span{
+    border-radius:50% ;
+    padding: 10px;
+    display: inline-block;
+    background-color: #e0e0e0;
+}
+.pmt-b-right span{
+    border-radius:50% ;
+    padding: 10px;
+    display: inline-block;
+    background-color: orangered;
+    color: white;
+}
+.p-main-img1{
+    flex-basis: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    position: relative;
+}
+.p-main-img2{
+    flex-basis: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    position: relative;
+}
+.pmi-1{
+    position: absolute;
+    top: 0;
+    right: 0;
+    color: white;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.pmi-1-txt{
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+}
+
+.pmi-1-txt span{
+    font-weight: 200;
+    padding: 4px;
+}
+
+.pmi-1-sub-txt{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.pmi-1-sub-txt p{
+    display: flex;
+    align-items: center;
+}
+.pmi-1-sub-txt a{
+    padding: 7px 13px;
+    border: 1px solid white;
+    text-decoration: none;
+    color: white;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.pm1-2-txt{
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 20px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    color: white;
+}
+.pm1-2-top{
+    display: flex;
+    justify-content:space-between;
+    align-items: start;
+}
+
+.pm1-2-top .left{
+    padding:2px ;
+    background-color: #e0e0e03a;
+    color: white;
+    border-radius: 20px;
+}
+.pm1-2-top .right{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    background-color: #e0e0e03a;
+    color: white;
+    border-radius: 20px;
+    align-items: start;
+} 
+.pm1-2-top .right .icon{
+    color: orangered;
+    background-color: white;
+    border-radius: 50%;
+    padding: 5px;
+    font-size: 20px;
+}       
+
+.pm1-2-top .right{
+    font-size: 26px;
+    width: 90px;
+}
+
+.pm1-2-top .right span{
+    font-size: 13px;
+}
+.pmi-2-bottom .p1-bottom1 span{
+    font-size: 25px;
+}
+.pmi-2-bottom .p2-bottom2{
+    font-size: 40px ;
+}
+.pmi-2-bottom .p3-bottom3{
+    display: flex;
+    align-items: center;
+}
+
+.parent-featured {
+    width: 100%;
+    display: flex;
+   
+}
+
+.featured {
+     padding: 20px;
+    display: flex;
+    gap: 32px;
+    width: 100%;
+    justify-content: space-between;
+  align-items: stretch; 
+}
+
+.featured-image, .featured-content {
+    flex: 1;
+}
+
+.featured-content {
+    align-self: start;
+    display: flex;
+    flex-direction: column;
+    align-content: space-between;
+    height: 100%;
+}
+
+.featured-image {
+    position: relative;
+}
+
+.featured-image img {
+    width: 100%;
+    height: 600px;
+    border-radius: 12px;
+    object-fit: cover;
+    position: relative;
+}
+
+
+.tracks {
+    position: absolute;
+    background-color: white;
+    height: 400px;
+    width: 70%;
+    border-radius: 12px;
+    top: 18%;
+    left: 15%;
+}
+
+.background {
+    background-color: rgb(0, 117, 121);
+    padding: 2px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    aspect-ratio: 1/1;
+}
+
+.heading {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-bottom:10px;
+}
+
+.heading h3 {
+    font-weight: 500;
+}
+
+.featured-content h2 {
+    font-size: 38px;
+    line-height: 44px;
+    font-weight: 500;
+}
+
+.featured-icons {
+    margin-top: 14px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.featured-icons span {
+    background-color: white;
+    padding: 16px;
+    border-radius: 50%;
+    font-size: 18px;
+}
+
+.count {
+    background-color: #ff1e00 !important;
+    font-size: 12px !important;
+    aspect-ratio: 1/1 !important;
+    padding: 4px !important;
+    color: white;
+}
+
+.second-content {
+    margin-top: auto;
+}
